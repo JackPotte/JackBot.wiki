@@ -6,9 +6,10 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # Créer automatiquement les flexions féminines des adjectifs.
 # Synchroniser les prononciations des flexions via les modèles d’accord et de conjugaison.
 # Synchroniser les flexions via les modèles d’accord et de conjugaison (si c'est attesté sur d’autres sites ?).
-# Remplacer par {{M|en-nom-rég}} les <nowiki>==\n'''archivist''' ({{p}} : '''archivists''')</nowiki> et <nowiki>(''Pluriel :'' [[quadruple bogeys]])</nowiki>.
+# Remplacer par {{M|en-nom-rég}} les {{{==\n'''archivist''' ({{p}} : '''archivists''')}}} et {{{(''Pluriel :'' [[quadruple bogeys]])}}}.
 
 === Traductions ===
+# Ajouter {{{{{S|traductions}}}}} dans chaque section au lieu d'une fois par page.
 # Synchroniser les articles en langues étrangères avec les paragraphes de traductions du français (ex anglais :"<nowiki>:en {{t-|fr|inexistants}}</nowiki>") avec {{M|vérifier création automatique}}.
 # Ajouter les {{modl|trad}} quand ils manquent dans {{modl|S|traductions}} (et tous les {{modl|T}} dans les exceptions comme ''[[vampire]]'').
 # Ajouter les {{modl|trad-début}} quand ils manquent dans {{modl|S|traductions}}.
