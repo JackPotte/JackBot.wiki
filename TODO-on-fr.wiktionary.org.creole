@@ -7,6 +7,7 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # Synchroniser les prononciations des flexions via les modèles d’accord et de conjugaison.
 # Synchroniser les flexions via les modèles d’accord et de conjugaison (si c'est attesté sur d’autres sites ?).
 # Remplacer par {{{{{M|en-nom-rég}}}}} les {{{==\n'''archivist''' ({{p}} : '''archivists''')}}} et {{{(''Pluriel :'' [[quadruple bogeys]])}}}.
+# Mutualiser les checks avec en.wikt pour {{{{{t -> {{t+}}}
 
 === Traductions ===
 # Ajouter {{{{{S|traductions}}}}} dans chaque section au lieu d'une fois par page.
