@@ -69,3 +69,4 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # Hook Jenkins (ou Travis) pour tests unitaires des PR.
 # Créer un config.dist pour avoir une config de dev en .gitignore (pour choisir par exemple d'ignorer le traitement des traductions très long).
 # Factorisation des main() avec arguments nommés (avec des sous-dossiers par langue ou par projet).
+# Lister les locutions dont le genre est différent de ses composés (ex : https://fr.wiktionary.org/w/index.php?title=activit%C3%A9s_partielles&type=revision&diff=27772490&oldid=27547014)
