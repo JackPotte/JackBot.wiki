@@ -17,11 +17,10 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # Gérer les paragraphes "S|traductions" présents dans les langues étrangères (ex : http://fr.wiktionary.org/w/index.php?title=%D7%99%D7%AA%D7%A8&diff=14987584&oldid=14987563).
 
 === Étymologies ===
-# Migrer les étymologie avec {{M|cf}} ou [//fr.wiktionary.org/w/index.php?title=r%C3%A9tropropulsion&action=edit&oldid=24791827 avec la phrase standard] vers {{M|composé de}} (pour l'autocatégorisation des affixes)
-# Ajouter les {{modl|L}} comme les {{modl|T}} dans {{modl|-drv-int-}}.
-# Trier les {{L| comme {{T|
-# Synchroniser les {{modl|-drv-int-}} avec les {{modl|-étym-}} (avec une note de relecture ?).
-# Remplacer certains {{{{{cf}}}}} par {{{{{composé de}}}}}
+# Remplacer certains {{{{{cf}}}}} par {{{{{composé de}}}}} (pour l'autocatégorisation)
+# Ajouter les {{{{{L}}}}} comme les {{{{{T}}}}} dans {{{{{S|-drv-int-}}}}}.
+# Trier les {{{{{L|}}} comme {{{{{T|}}}
+# Synchroniser les {{{{{S|-drv-int-}}}}} avec les {{{{{S|-étym-}}}}} (semi-auto ou avec une note à retirer après relecture).
 
 === Autres ===
 # Ajouter des modèles des lexiques demandés dans {{modl|terme}}, ex : {{modl|tapisserie}} (ou au moins les lister dans [[WT:GC]], avec <code><nowiki>insource:/\{\{term\| *Tapisserie *\}\}/</nowiki></code>).
