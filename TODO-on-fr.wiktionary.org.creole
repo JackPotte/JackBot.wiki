@@ -21,7 +21,7 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # Ajouter les {{modl|L}} comme les {{modl|T}} dans {{modl|-drv-int-}}.
 # Trier les {{L| comme {{T|
 # Synchroniser les {{modl|-drv-int-}} avec les {{modl|-étym-}} (avec une note de relecture ?).
-# Remplacer certains {{cf}} par {{composé de}}
+# Remplacer certains {{{{{cf}}}}} par {{{{{composé de}}}}}
 
 === Autres ===
 # Ajouter des modèles des lexiques demandés dans {{modl|terme}}, ex : {{modl|tapisserie}} (ou au moins les lister dans [[WT:GC]], avec <code><nowiki>insource:/\{\{term\| *Tapisserie *\}\}/</nowiki></code>).
