@@ -59,7 +59,7 @@ Pour demander de nouvelles fonctionnalités, ne pas hésiter à les faire préal
 # MàJ des LsD par cron pour les discussions par mois et années.
 # Lister les liens rouges des titres de [[WT:PM]] (avec lien vers discussion) si un modèle "refus" est absent du titre de section.
 * Traiter les modèles encapsulés, et en remplacer les désuets ([//fr.wiktionary.org/w/index.php?title=abung&action=edit&oldid=22463659 exemple]).
-* Remplacer les https?://cnrtl.fr/definition/{{PAGENAME}}\n par {{R:CNTRL}}
+* Remplacer les https?://cnrtl.fr/definition/{{{{PAGENAME}}}}\n par {{{{R:CNTRL}}}}
 
 == Une fois ==
 # Terminer l’interface graphique :
